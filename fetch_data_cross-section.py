@@ -167,4 +167,22 @@ rcfd2 = db.raw_sql(f"""
     FROM bank_all.wrds_call_rcfd_2
     WHERE bank_all.wrds_call_rcfd_2.rssd9999 IN ({dates})
 """)
+keys = ["bank_id", "report_date", "submission_date"]
+id_cols = ["rssd9017", "rssd9200"]          # bank name & state: in every table, keep once
 
+parts = []
+for i, p in enumerate((rcon1, rcon2, rcfd1, rcfd2)):   # rcon1 first: nearly every bank files it, so ids are kept
+    p["report_date"] = p["report_date"].str[:10]
+    if i > 0:
+        p = p.drop(columns=id_cols)
+    parts.append(p.drop_duplicates(keys, keep="last"))
+
+cross_section = parts[0]
+for p in parts[1:]:
+    cross_section = cross_section.merge(p, on=keys, how="outer")
+
+cross_section = cross_section.sort_values(keys).reset_index(drop=True)
+
+
+cross_section.to_csv(out_dir / "cross_section.csv", index=False)
+print(f"Saved {len(cross_section)} rows to {out_dir / 'cross_section.csv'}")
