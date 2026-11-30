@@ -2,8 +2,8 @@
 \begin{table}[H]
     \centering
     \singlespacing
-    \caption{Outliers, high-leverage banks and influence on the slope}
-    \label{app:E1}
+    \caption{Residual SD by fifth of fitted $\ln(Z)$}
+    \label{tab:residual_sd}
     \begin{threeparttable}
         % -- Table settings (local to this table)
         \small
@@ -15,14 +15,14 @@
         \setlength{\lightrulewidth}{0.3pt}
         \color{black!65}
         \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrrr@{}}
-            \textcolor{liquiditynavy}{\bfseries Period} & \textcolor{liquiditynavy}{\bfseries n} & \textcolor{liquiditynavy}{\bfseries Outliers (|e/s| > 3)} & \textcolor{liquiditynavy}{\bfseries High leverage (|z| > 3)} & \textcolor{liquiditynavy}{\bfseries Both} & \textcolor{liquiditynavy}{\bfseries Flagged in total} & \textcolor{liquiditynavy}{\bfseries Largest change in slope / SE} \\
+             & \textcolor{liquiditynavy}{\bfseries Lowest} & \textcolor{liquiditynavy}{\bfseries 2nd} & \textcolor{liquiditynavy}{\bfseries 3rd} & \textcolor{liquiditynavy}{\bfseries 4th} & \textcolor{liquiditynavy}{\bfseries Highest} & \textcolor{liquiditynavy}{\bfseries Ratio (max/min)} \\
             \arrayrulecolor{black}\toprule
             \arrayrulecolor{black!20}
-            2004-06 Pre-crisis & 7,267 & 57 & 164 & 3 & 218 & 0.199 \\
+            2004-06 Pre-crisis & 0.824 & 0.753 & 0.747 & 0.717 & 0.767 & 1.150 \\
             \midrule
-            2007-09 Crisis & 6,821 & 74 & 142 & 2 & 214 & 0.148 \\
+            2007-09 Crisis & 1.369 & 1.160 & 1.035 & 0.972 & 0.980 & 1.408 \\
             \midrule
-            2023-25 Recent & 4,259 & 52 & 100 & 6 & 146 & 0.252 \\
+            2023-25 Recent & 0.946 & 0.779 & 0.735 & 0.689 & 0.732 & 1.374 \\
             \arrayrulecolor{black}\bottomrule
         \end{tabularx}
     \end{threeparttable}

@@ -1,9 +1,10 @@
 %TC:ignore
+\appnum{B2}
 \begin{table}[H]
     \centering
     \singlespacing
-    \caption{Partial F-test: is the diversification slope the same in all periods?}
-    \label{tab:interaction_f}
+    \caption{Correlation of each regression variable with $\ln(Z)$, by period}
+    \label{app:B4}
     \begin{threeparttable}
         % -- Table settings (local to this table)
         \small
@@ -15,10 +16,18 @@
         \setlength{\lightrulewidth}{0.3pt}
         \color{black!65}
         \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
-             & \textcolor{liquiditynavy}{\bfseries Partial F} & \textcolor{liquiditynavy}{\bfseries df} & \textcolor{liquiditynavy}{\bfseries p} \\
+            \textcolor{liquiditynavy}{\bfseries Correlation with ln(Z)} & \textcolor{liquiditynavy}{\bfseries 2004-06 Pre-crisis} & \textcolor{liquiditynavy}{\bfseries 2007-09 Crisis} & \textcolor{liquiditynavy}{\bfseries 2023-25 Recent} \\
             \arrayrulecolor{black}\toprule
             \arrayrulecolor{black!20}
-            H0: same Div slope in all periods & 53.772 & (2, 18323) & $<0.001$ \\
+            ln\_z & 1.000 & 1.000 & 1.000 \\
+            \midrule
+            div & 0.028 & 0.184 & $-0.021$ \\
+            \midrule
+            log\_assets & 0.264 & $-0.071$ & 0.130 \\
+            \midrule
+            liquidity & 0.077 & 0.248 & $-0.060$ \\
+            \midrule
+            deposit\_share & 0.004 & 0.096 & 0.011 \\
             \arrayrulecolor{black}\bottomrule
         \end{tabularx}
     \end{threeparttable}
