@@ -1,0 +1,34 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Correlation matrix of regression variables, crisis period}
+    \label{app:B4b}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \footnotesize
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Crisis period} & \textcolor{liquiditynavy}{\bfseries ln\_z} & \textcolor{liquiditynavy}{\bfseries div} & \textcolor{liquiditynavy}{\bfseries log\_assets} & \textcolor{liquiditynavy}{\bfseries liquidity} & \textcolor{liquiditynavy}{\bfseries deposit\_share} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            ln\_z & 1.000 & 0.184 & $-0.071$ & 0.248 & 0.096 \\
+            \midrule
+            div & 0.184 & 1.000 & $-0.107$ & 0.168 & 0.271 \\
+            \midrule
+            log\_assets & $-0.071$ & $-0.107$ & 1.000 & $-0.150$ & $-0.179$ \\
+            \midrule
+            liquidity & 0.248 & 0.168 & $-0.150$ & 1.000 & 0.058 \\
+            \midrule
+            deposit\_share & 0.096 & 0.271 & $-0.179$ & 0.058 & 1.000 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

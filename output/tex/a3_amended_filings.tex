@@ -1,0 +1,28 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Amended filings replaced by the latest submission}
+    \label{app:A3}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+             & \textcolor{liquiditynavy}{\bfseries Original data rows} & \textcolor{liquiditynavy}{\bfseries Rows retained} & \textcolor{liquiditynavy}{\bfseries Amended rows removed} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            quarterly & 251,690 & 241,675 & 10,015 \\
+            \midrule
+            cross\_section & 21,768 & 21,027 & 741 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

@@ -1,0 +1,26 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Partial F-test: is the diversification slope the same in all periods?}
+    \label{tab:interaction_f}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+             & \textcolor{liquiditynavy}{\bfseries Partial F} & \textcolor{liquiditynavy}{\bfseries df} & \textcolor{liquiditynavy}{\bfseries p} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            H0: same Div slope in all periods & 53.772 & (2, 18323) & $<0.001$ \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

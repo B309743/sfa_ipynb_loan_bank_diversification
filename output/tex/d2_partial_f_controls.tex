@@ -1,0 +1,30 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Partial F-test: do the controls add to Model 1?}
+    \label{app:D2}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Period} & \textcolor{liquiditynavy}{\bfseries Partial F} & \textcolor{liquiditynavy}{\bfseries df} & \textcolor{liquiditynavy}{\bfseries p} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & 131.379 & (6, 7259) & $<0.001$ \\
+            \midrule
+            2007-09 Crisis & 103.893 & (6, 6813) & $<0.001$ \\
+            \midrule
+            2023-25 Recent & 18.454 & (6, 4251) & $<0.001$ \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

@@ -1,0 +1,30 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{ANOVA table, 2023-25 Recent}
+    \label{app:C1_recent}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrr@{}}
+             & \textcolor{liquiditynavy}{\bfseries df} & \textcolor{liquiditynavy}{\bfseries SS} & \textcolor{liquiditynavy}{\bfseries MS} & \textcolor{liquiditynavy}{\bfseries F} & \textcolor{liquiditynavy}{\bfseries p} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            Between (quartiles) & 3 & 8.821 & 2.940 & 4.690 & 0.003 \\
+            \midrule
+            Within (error) & 4,255 & 2,667.835 & 0.627 &  &  \\
+            \midrule
+            Total & 4,258 & 2,676.656 &  &  &  \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

@@ -1,0 +1,4 @@
+Period,n,Outliers (|e/s| > 3),High leverage (|z| > 3),Both,Flagged in total,Largest change in slope / SE
+2004-06 Pre-crisis,7267,57,164,3,218,0.199
+2007-09 Crisis,6821,74,142,2,214,0.148
+2023-25 Recent,4259,52,100,6,146,0.252

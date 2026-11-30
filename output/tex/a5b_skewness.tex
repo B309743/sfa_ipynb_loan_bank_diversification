@@ -1,0 +1,30 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Banks and skewness of Z and $\ln(Z)$ by period}
+    \label{app:A5b}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries period} & \textcolor{liquiditynavy}{\bfseries banks} & \textcolor{liquiditynavy}{\bfseries skew\_z} & \textcolor{liquiditynavy}{\bfseries skew\_ln\_z} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & 7,267 & 1.900 & $-0.629$ \\
+            \midrule
+            2007-09 Crisis & 6,821 & 2.117 & $-1.132$ \\
+            \midrule
+            2023-25 Recent & 4,259 & 1.893 & $-1.127$ \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

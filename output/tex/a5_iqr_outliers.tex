@@ -1,0 +1,34 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Share of banks outside the 1.5$\times$IQR fences (\%)}
+    \label{app:A5}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrrrrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries \% of banks outside the 1.5$\times$IQR fences} & \textcolor{liquiditynavy}{\bfseries z} & \textcolor{liquiditynavy}{\bfseries roa} & \textcolor{liquiditynavy}{\bfseries car} & \textcolor{liquiditynavy}{\bfseries sd\_roa} & \textcolor{liquiditynavy}{\bfseries div} & \textcolor{liquiditynavy}{\bfseries log\_assets} & \textcolor{liquiditynavy}{\bfseries liquidity} & \textcolor{liquiditynavy}{\bfseries deposit\_share} & \textcolor{liquiditynavy}{\bfseries ln\_z (after log)} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & 4.5 & 6.6 & 5.9 & 8.8 & 5.6 & 2.8 & 1.1 & 5.0 & 1.7 \\
+            \midrule
+            2007-09 Crisis & 5.1 & 12.1 & 6.2 & 9.8 & 4.3 & 2.4 & 2.1 & 4.9 & 2.7 \\
+            \midrule
+            2023-25 Recent & 3.5 & 6.2 & 5.5 & 11.4 & 5.1 & 3.3 & 1.0 & 4.1 & 3.7 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item \textit{Notes.} Fences are $Q_1 - 1.5\,\text{IQR}$ and $Q_3 + 1.5\,\text{IQR}$ within each period. Flagged banks are kept.
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

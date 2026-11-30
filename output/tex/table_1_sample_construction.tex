@@ -1,0 +1,44 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Sample construction}
+    \label{tab:sample}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Step} & \textcolor{liquiditynavy}{\bfseries Pre-crisis 2004-06} & \textcolor{liquiditynavy}{\bfseries Crisis 2007-09} & \textcolor{liquiditynavy}{\bfseries Recent 2023-25} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            Raw extract of Call Report filings & 8,348 & 7,922 & 5,498 \\
+            \midrule
+            Keep each bank's latest filing & 8,348 & 7,922 & 4,757 \\
+            \midrule
+            Drop banks with no loans, deposits or equity & 8,195 & 7,789 & 4,645 \\
+            \midrule
+            Drop banks outside the four Census regions & 8,178 & 7,772 & 4,637 \\
+            \midrule
+            Drop missing loan mix or controls & 8,178 & 7,772 & 4,637 \\
+            \midrule
+            Drop banks with fewer than 10 of 12 valid quarters & 7,269 & 6,894 & 4,261 \\
+            \midrule
+            Drop banks with Z $\le$ 0 (losses larger than equity) & 7,267 & 6,821 & 4,259 \\
+            \midrule
+            Final sample (bank-periods) & 7,267 & 6,821 & 4,259 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item \textit{Notes.} Each row gives the number of banks remaining after that step.
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

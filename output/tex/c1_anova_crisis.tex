@@ -1,0 +1,30 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{ANOVA table, 2007-09 Crisis}
+    \label{app:C1_crisis}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrr@{}}
+             & \textcolor{liquiditynavy}{\bfseries df} & \textcolor{liquiditynavy}{\bfseries SS} & \textcolor{liquiditynavy}{\bfseries MS} & \textcolor{liquiditynavy}{\bfseries F} & \textcolor{liquiditynavy}{\bfseries p} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            Between (quartiles) & 3 & 436.370 & 145.457 & 107.736 & $<0.001$ \\
+            \midrule
+            Within (error) & 6,817 & 9,203.750 & 1.350 &  &  \\
+            \midrule
+            Total & 6,820 & 9,640.121 &  &  &  \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

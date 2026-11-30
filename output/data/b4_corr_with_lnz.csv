@@ -1,0 +1,6 @@
+Correlation with ln(Z),2004-06 Pre-crisis,2007-09 Crisis,2023-25 Recent
+ln_z,1.000,1.000,1.000
+div,0.028,0.184,-0.021
+log_assets,0.264,-0.071,0.130
+liquidity,0.077,0.248,-0.060
+deposit_share,0.004,0.096,0.011

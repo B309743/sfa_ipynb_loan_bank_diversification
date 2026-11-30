@@ -1,0 +1,30 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Welch's ANOVA of $\ln(Z)$ by diversification quartile}
+    \label{app:C1c}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Period} & \textcolor{liquiditynavy}{\bfseries n} & \textcolor{liquiditynavy}{\bfseries Welch F} & \textcolor{liquiditynavy}{\bfseries df1} & \textcolor{liquiditynavy}{\bfseries df2} & \textcolor{liquiditynavy}{\bfseries p} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & 7,267 & 1.926 & 3 & 4,032.246 & 0.123 \\
+            \midrule
+            2007-09 Crisis & 6,821 & 104.021 & 3 & 3,753.410 & $<0.001$ \\
+            \midrule
+            2023-25 Recent & 4,259 & 4.729 & 3 & 2,359.640 & 0.003 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore
