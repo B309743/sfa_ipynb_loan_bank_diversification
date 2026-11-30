@@ -1,0 +1,41 @@
+%TC:ignore
+\appnum{G1}
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Diversification of banks with and without a usable Z-score (Welch t-test)}
+    \label{app:G1}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \footnotesize
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xlrrrrrrrrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Period} & \textcolor{liquiditynavy}{\bfseries Without Z means} & \textcolor{liquiditynavy}{\bfseries n with Z} & \textcolor{liquiditynavy}{\bfseries n without Z} & \textcolor{liquiditynavy}{\bfseries Div with Z} & \textcolor{liquiditynavy}{\bfseries Div without Z} & \textcolor{liquiditynavy}{\bfseries Difference} & \textcolor{liquiditynavy}{\bfseries Welch t} & \textcolor{liquiditynavy}{\bfseries df} & \textcolor{liquiditynavy}{\bfseries p} & \textcolor{liquiditynavy}{\bfseries CI low} & \textcolor{liquiditynavy}{\bfseries CI high} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & No usable Z (missing or Z <= 0) & 7,267 & 911 & 0.6312 & 0.6039 & 0.0273 & 4.8936 & 1,106.1241 & $<0.001$ & 0.0164 & 0.0382 \\
+            \midrule
+             & Missing Z only & 7,267 & 909 & 0.6312 & 0.6036 & 0.0276 & 4.9414 & 1,103.1483 & $<0.001$ & 0.0166 & 0.0386 \\
+            \arrayrulecolor{black!35}\midrule\arrayrulecolor{black!20}
+            2007-09 Crisis & No usable Z (missing or Z <= 0) & 6,821 & 951 & 0.6160 & 0.5596 & 0.0563 & 9.8709 & 1,172.9763 & $<0.001$ & 0.0451 & 0.0675 \\
+            \midrule
+             & Missing Z only & 6,821 & 878 & 0.6160 & 0.5651 & 0.0509 & 8.6852 & 1,070.8678 & $<0.001$ & 0.0394 & 0.0623 \\
+            \arrayrulecolor{black!35}\midrule\arrayrulecolor{black!20}
+            2023-25 Recent & No usable Z (missing or Z <= 0) & 4,259 & 378 & 0.5899 & 0.5730 & 0.0168 & 2.1587 & 453.9730 & 0.031 & 0.0015 & 0.0322 \\
+            \midrule
+             & Missing Z only & 4,259 & 376 & 0.5899 & 0.5749 & 0.0150 & 1.9378 & 453.5281 & 0.053 & $-0.0002$ & 0.0301 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item \textit{Notes.} Banks pass every Table 1 step before the Z-score steps. Difference = with $-$ without; 95\% Welch confidence interval.
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

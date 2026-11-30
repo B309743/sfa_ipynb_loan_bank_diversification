@@ -1,0 +1,53 @@
+%TC:ignore
+\appnum{A6}
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Share of banks outside the 1.5$\times$IQR fences (\%), and skewness of Z and $\ln(Z)$}
+    \label{app:A6}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+             & \textcolor{liquiditynavy}{\bfseries 2004-06 Pre-crisis} & \textcolor{liquiditynavy}{\bfseries 2007-09 Crisis} & \textcolor{liquiditynavy}{\bfseries 2023-25 Recent} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            z & 4.500 & 5.073 & 3.522 \\
+            \midrule
+            roa & 6.591 & 12.051 & 6.222 \\
+            \midrule
+            car & 5.890 & 6.172 & 5.494 \\
+            \midrule
+            sd\_roa & 8.766 & 9.764 & 11.388 \\
+            \midrule
+            div & 5.628 & 4.340 & 5.119 \\
+            \midrule
+            log\_assets & 2.821 & 2.360 & 3.264 \\
+            \midrule
+            liquidity & 1.142 & 2.082 & 1.033 \\
+            \midrule
+            deposit\_share & 5.036 & 4.882 & 4.109 \\
+            \midrule
+            ln\_z (after log) & 1.693 & 2.727 & 3.733 \\
+            \midrule
+            banks & 7,267 & 6,821 & 4,259 \\
+            \midrule
+            skew\_z & 1.900 & 2.117 & 1.893 \\
+            \midrule
+            skew\_ln\_z & $-0.629$ & $-1.132$ & $-1.127$ \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item \textit{Notes.} Fences are $Q_1 - 1.5\,\text{IQR}$ and $Q_3 + 1.5\,\text{IQR}$ within each period. Flagged banks are kept.
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

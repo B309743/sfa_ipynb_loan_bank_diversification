@@ -1,0 +1,36 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Banks by Census region and period, with mean $\ln(Z)$}
+    \label{tab:region}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \footnotesize
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrrrrrrrrr@{}}
+             & \multicolumn{4}{c}{\textcolor{liquiditynavy}{\bfseries 2004-06 Pre-crisis}} & \multicolumn{4}{c}{\textcolor{liquiditynavy}{\bfseries 2007-09 Crisis}} & \multicolumn{4}{c}{\textcolor{liquiditynavy}{\bfseries 2023-25 Recent}} \\
+            \cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}
+            \textcolor{liquiditynavy}{\bfseries Region} & \textcolor{liquiditynavy}{\bfseries n} & \textcolor{liquiditynavy}{\bfseries \% of banks} & \textcolor{liquiditynavy}{\bfseries Mean ln(Z)} & \textcolor{liquiditynavy}{\bfseries SD ln(Z)} & \textcolor{liquiditynavy}{\bfseries n} & \textcolor{liquiditynavy}{\bfseries \% of banks} & \textcolor{liquiditynavy}{\bfseries Mean ln(Z)} & \textcolor{liquiditynavy}{\bfseries SD ln(Z)} & \textcolor{liquiditynavy}{\bfseries n} & \textcolor{liquiditynavy}{\bfseries \% of banks} & \textcolor{liquiditynavy}{\bfseries Mean ln(Z)} & \textcolor{liquiditynavy}{\bfseries SD ln(Z)} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            Midwest & 3,212 & 44.200 & 4.875 & 0.784 & 2,973 & 43.586 & 4.242 & 1.073 & 1,896 & 44.517 & 4.919 & 0.710 \\
+            \midrule
+            Northeast & 689 & 9.481 & 5.191 & 0.814 & 631 & 9.251 & 4.399 & 1.175 & 441 & 10.355 & 4.981 & 0.832 \\
+            \midrule
+            South & 2,604 & 35.833 & 4.853 & 0.808 & 2,468 & 36.182 & 4.051 & 1.197 & 1,525 & 35.807 & 4.857 & 0.837 \\
+            \midrule
+            West & 762 & 10.486 & 4.746 & 0.812 & 749 & 10.981 & 3.503 & 1.380 & 397 & 9.321 & 4.804 & 0.927 \\
+            \midrule
+            Total & 7,267 & 100.000 & 4.884 & 0.805 & 6,821 & 100.000 & 4.106 & 1.189 & 4,259 & 100.000 & 4.892 & 0.793 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

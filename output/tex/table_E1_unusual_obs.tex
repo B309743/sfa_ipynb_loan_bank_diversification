@@ -1,0 +1,31 @@
+%TC:ignore
+\appnum{E1}
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Outliers, high-leverage banks and influence on the slope}
+    \label{app:E1}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Period} & \textcolor{liquiditynavy}{\bfseries n} & \textcolor{liquiditynavy}{\bfseries Outliers (|e/s| > 3)} & \textcolor{liquiditynavy}{\bfseries High leverage (|z| > 3)} & \textcolor{liquiditynavy}{\bfseries Both} & \textcolor{liquiditynavy}{\bfseries Flagged in total} & \textcolor{liquiditynavy}{\bfseries Largest change in slope / SE} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & 7,267 & 57 & 164 & 3 & 218 & 0.199 \\
+            \midrule
+            2007-09 Crisis & 6,821 & 74 & 142 & 2 & 214 & 0.148 \\
+            \midrule
+            2023-25 Recent & 4,259 & 52 & 100 & 6 & 146 & 0.252 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

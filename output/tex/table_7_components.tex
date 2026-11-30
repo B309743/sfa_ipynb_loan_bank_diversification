@@ -1,0 +1,52 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Components of Z by diversification quartile (period means)}
+    \label{tab:components}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xlrrrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Period} & \textcolor{liquiditynavy}{\bfseries Quartile} & \textcolor{liquiditynavy}{\bfseries ROA (\%)} & \textcolor{liquiditynavy}{\bfseries Capital ratio (\%)} & \textcolor{liquiditynavy}{\bfseries ROA + CAR} & \textcolor{liquiditynavy}{\bfseries SD of ROA (pp)} & \textcolor{liquiditynavy}{\bfseries Mean ln(Z)} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & Q1 (least) & 0.244 & 12.088 & 12.332 & 0.155 & 4.855 \\
+            \midrule
+             & Q2 & 0.246 & 10.450 & 10.697 & 0.122 & 4.877 \\
+            \midrule
+             & Q3 & 0.239 & 10.505 & 10.744 & 0.107 & 4.919 \\
+            \midrule
+             & Q4 (most) & 0.241 & 10.503 & 10.744 & 0.107 & 4.884 \\
+            \arrayrulecolor{black!35}\midrule\arrayrulecolor{black!20}
+            2007-09 Crisis & Q1 (least) & $-0.317$ & 11.023 & 10.706 & 0.402 & 3.740 \\
+            \midrule
+             & Q2 & $-0.112$ & 10.176 & 10.065 & 0.280 & 4.032 \\
+            \midrule
+             & Q3 & $-0.009$ & 10.283 & 10.274 & 0.225 & 4.228 \\
+            \midrule
+             & Q4 (most) & 0.078 & 10.625 & 10.702 & 0.180 & 4.425 \\
+            \arrayrulecolor{black!35}\midrule\arrayrulecolor{black!20}
+            2023-25 Recent & Q1 (least) & 0.247 & 13.212 & 13.459 & 0.151 & 4.930 \\
+            \midrule
+             & Q2 & 0.257 & 10.998 & 11.255 & 0.122 & 4.921 \\
+            \midrule
+             & Q3 & 0.292 & 10.464 & 10.757 & 0.107 & 4.903 \\
+            \midrule
+             & Q4 (most) & 0.292 & 10.550 & 10.843 & 0.121 & 4.815 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item \textit{Notes.} Means of the components, so ROA + CAR divided by SD of ROA does not equal mean Z exactly.
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

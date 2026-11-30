@@ -1,0 +1,30 @@
+%TC:ignore
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Diversification coefficient with and without outliers and high-leverage banks}
+    \label{tab:robustness}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Period} & \textcolor{liquiditynavy}{\bfseries Banks removed} & \textcolor{liquiditynavy}{\bfseries Model 1 b(div), all} & \textcolor{liquiditynavy}{\bfseries Model 1 b(div), without} & \textcolor{liquiditynavy}{\bfseries Model 2 b(div), all} & \textcolor{liquiditynavy}{\bfseries Model 2 b(div), without} & \textcolor{liquiditynavy}{\bfseries Model 2 SE, all} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & 218 & 0.154 & 0.067 & 0.180 & 0.116 & 0.068 \\
+            \midrule
+            2007-09 Crisis & 214 & 1.466 & 1.744 & 1.053 & 1.345 & 0.101 \\
+            \midrule
+            2023-25 Recent & 146 & $-0.110$ & $-0.396$ & $-0.226$ & $-0.440$ & 0.087 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

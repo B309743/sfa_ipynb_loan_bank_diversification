@@ -1,0 +1,77 @@
+%TC:ignore
+\appnum{F1}
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Pooled interaction model: all coefficients (pre-crisis is the reference period)}
+    \label{app:F1}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \footnotesize
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrrr@{}}
+             & \textcolor{liquiditynavy}{\bfseries b} & \textcolor{liquiditynavy}{\bfseries SE} & \textcolor{liquiditynavy}{\bfseries t} & \textcolor{liquiditynavy}{\bfseries p} & \textcolor{liquiditynavy}{\bfseries CI low} & \textcolor{liquiditynavy}{\bfseries CI high} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            Intercept & 1.869 & 0.166 & 11.271 & $<0.001$ & 1.544 & 2.194 \\
+            \midrule
+            C(period)[T.2007-09 Crisis] & 1.013 & 0.224 & 4.515 & $<0.001$ & 0.573 & 1.453 \\
+            \midrule
+            C(period)[T.2023-25 Recent] & 1.852 & 0.269 & 6.889 & $<0.001$ & 1.325 & 2.379 \\
+            \midrule
+            C(region)[T.Northeast] & 0.106 & 0.042 & 2.492 & 0.013 & 0.023 & 0.189 \\
+            \midrule
+            C(region)[T.South] & $-0.097$ & 0.024 & $-3.954$ & $<0.001$ & $-0.144$ & $-0.049$ \\
+            \midrule
+            C(region)[T.West] & $-0.198$ & 0.038 & $-5.176$ & $<0.001$ & $-0.273$ & $-0.123$ \\
+            \midrule
+            C(region)[T.Northeast]:C(period)[T.2007-09 Crisis] & 0.202 & 0.061 & 3.329 & $<0.001$ & 0.083 & 0.321 \\
+            \midrule
+            C(region)[T.South]:C(period)[T.2007-09 Crisis] & $-0.123$ & 0.035 & $-3.504$ & $<0.001$ & $-0.192$ & $-0.054$ \\
+            \midrule
+            C(region)[T.West]:C(period)[T.2007-09 Crisis] & $-0.307$ & 0.055 & $-5.593$ & $<0.001$ & $-0.414$ & $-0.199$ \\
+            \midrule
+            C(region)[T.Northeast]:C(period)[T.2023-25 Recent] & $-0.157$ & 0.067 & $-2.351$ & 0.019 & $-0.287$ & $-0.026$ \\
+            \midrule
+            C(region)[T.South]:C(period)[T.2023-25 Recent] & 0.002 & 0.040 & 0.048 & 0.962 & $-0.077$ & 0.081 \\
+            \midrule
+            C(region)[T.West]:C(period)[T.2023-25 Recent] & $-0.003$ & 0.065 & $-0.039$ & 0.969 & $-0.130$ & 0.125 \\
+            \midrule
+            div & 0.180 & 0.081 & 2.218 & 0.027 & 0.021 & 0.339 \\
+            \midrule
+            div:C(period)[T.2007-09 Crisis] & 0.873 & 0.116 & 7.521 & $<0.001$ & 0.645 & 1.100 \\
+            \midrule
+            div:C(period)[T.2023-25 Recent] & $-0.406$ & 0.130 & $-3.128$ & 0.002 & $-0.661$ & $-0.152$ \\
+            \midrule
+            log\_assets & 0.189 & 0.009 & 20.481 & $<0.001$ & 0.171 & 0.207 \\
+            \midrule
+            log\_assets:C(period)[T.2007-09 Crisis] & $-0.205$ & 0.013 & $-15.864$ & $<0.001$ & $-0.230$ & $-0.179$ \\
+            \midrule
+            log\_assets:C(period)[T.2023-25 Recent] & $-0.114$ & 0.014 & $-8.342$ & $<0.001$ & $-0.140$ & $-0.087$ \\
+            \midrule
+            liquidity & 0.005 & 0.001 & 6.975 & $<0.001$ & 0.004 & 0.006 \\
+            \midrule
+            liquidity:C(period)[T.2007-09 Crisis] & 0.012 & 0.001 & 11.285 & $<0.001$ & 0.010 & 0.014 \\
+            \midrule
+            liquidity:C(period)[T.2023-25 Recent] & $-0.007$ & 0.001 & $-5.764$ & $<0.001$ & $-0.009$ & $-0.004$ \\
+            \midrule
+            deposit\_share & 0.007 & 0.001 & 6.114 & $<0.001$ & 0.005 & 0.010 \\
+            \midrule
+            deposit\_share:C(period)[T.2007-09 Crisis] & $-0.002$ & 0.002 & $-1.148$ & 0.251 & $-0.005$ & 0.001 \\
+            \midrule
+            deposit\_share:C(period)[T.2023-25 Recent] & $-0.002$ & 0.002 & $-0.881$ & 0.379 & $-0.007$ & 0.002 \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item \textit{Notes.} Partial F-test of one Div slope in all periods: F = 53.8 on (2, 18323), p $<$ 0.001.
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

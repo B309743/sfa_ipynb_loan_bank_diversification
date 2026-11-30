@@ -1,0 +1,53 @@
+%TC:ignore
+\appnum{D1}
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{OLS regressions of $\ln(Z)$, full coefficients by period}
+    \label{app:D1}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \footnotesize
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+             & \textcolor{liquiditynavy}{\bfseries 2004-06 Pre-crisis} & \textcolor{liquiditynavy}{\bfseries 2007-09 Crisis} & \textcolor{liquiditynavy}{\bfseries 2023-25 Recent} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            Intercept & 1.869*** (0.138) & 2.882*** (0.185) & 3.721*** (0.181) \\
+            \midrule
+            C(region)[T.Northeast] & 0.106** (0.035) & 0.308*** (0.053) & -0.051 (0.044) \\
+            \midrule
+            C(region)[T.South] & -0.097*** (0.020) & -0.220*** (0.031) & -0.095*** (0.027) \\
+            \midrule
+            C(region)[T.West] & -0.198*** (0.032) & -0.504*** (0.048) & -0.200*** (0.045) \\
+            \midrule
+            div & 0.180** (0.068) & 1.053*** (0.101) & -0.226** (0.087) \\
+            \midrule
+            log\_assets & 0.189*** (0.008) & -0.016 (0.011) & 0.075*** (0.009) \\
+            \midrule
+            liquidity & 0.005*** (0.001) & 0.017*** (0.001) & -0.002* (0.001) \\
+            \midrule
+            deposit\_share & 0.007*** (0.001) & 0.005*** (0.001) & 0.005** (0.002) \\
+            \midrule
+            n & 7,267 & 6,821 & 4,259 \\
+            \midrule
+            R^2 & 0.099 & 0.115 & 0.026 \\
+            \midrule
+            Adj. R^2 & 0.098 & 0.114 & 0.024 \\
+            \midrule
+            Overall F & 113.5*** & 126.5*** & 16.1*** \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item \textit{Notes.} Coefficient (SE); * p $<$ 0.05, ** p $<$ 0.01, *** p $<$ 0.001.
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+%TC:endignore

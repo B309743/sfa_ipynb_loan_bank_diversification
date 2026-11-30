@@ -1,0 +1,43 @@
+%TC:ignore
+\appnum{C1}
+\begin{table}[H]
+    \centering
+    \singlespacing
+    \caption{Full one-way ANOVA tables of $\ln(Z)$ by diversification quartile}
+    \label{app:C1}
+    \begin{threeparttable}
+        % -- Table settings (local to this table)
+        \small
+        \setlength{\tabcolsep}{5pt}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0.6pt}
+        \setlength{\heavyrulewidth}{0.8pt}
+        \setlength{\lightrulewidth}{0.3pt}
+        \color{black!65}
+        \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xlrrrrr@{}}
+            \textcolor{liquiditynavy}{\bfseries Period} & \textcolor{liquiditynavy}{\bfseries Source} & \textcolor{liquiditynavy}{\bfseries df} & \textcolor{liquiditynavy}{\bfseries SS} & \textcolor{liquiditynavy}{\bfseries MS} & \textcolor{liquiditynavy}{\bfseries F} & \textcolor{liquiditynavy}{\bfseries p} \\
+            \arrayrulecolor{black}\toprule
+            \arrayrulecolor{black!20}
+            2004-06 Pre-crisis & Between (quartiles) & 3 & 3.753 & 1.251 & 1.930 & 0.122 \\
+            \midrule
+             & Within (error) & 7,263 & 4,707.387 & 0.648 &  &  \\
+            \midrule
+             & Total & 7,266 & 4,711.140 &  &  &  \\
+            \arrayrulecolor{black!35}\midrule\arrayrulecolor{black!20}
+            2007-09 Crisis & Between (quartiles) & 3 & 436.370 & 145.457 & 107.736 & $<0.001$ \\
+            \midrule
+             & Within (error) & 6,817 & 9,203.750 & 1.350 &  &  \\
+            \midrule
+             & Total & 6,820 & 9,640.121 &  &  &  \\
+            \arrayrulecolor{black!35}\midrule\arrayrulecolor{black!20}
+            2023-25 Recent & Between (quartiles) & 3 & 8.821 & 2.940 & 4.690 & 0.003 \\
+            \midrule
+             & Within (error) & 4,255 & 2,667.835 & 0.627 &  &  \\
+            \midrule
+             & Total & 4,258 & 2,676.656 &  &  &  \\
+            \arrayrulecolor{black}\bottomrule
+        \end{tabularx}
+    \end{threeparttable}
+\end{table}
+%TC:endignore
