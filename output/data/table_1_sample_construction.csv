@@ -1,7 +1,9 @@
-Step,2004-06 Pre-crisis,2007-09 Crisis,2023-25 Recent
-1. Banks filing at the start date,8348,7922,4757
-"2. Drop no loans, deposits or equity",8195,7789,4645
-3. Drop banks outside the 4 Census regions,8178,7772,4637
-4. Drop missing loan mix or controls,8178,7772,4637
-5. Drop banks without a Z-score (< 10 valid quarters),7269,6894,4261
-6. Drop Z <= 0 (losses larger than equity),7267,6821,4259
+Step,Pre-crisis 2004-06,Crisis 2007-09,Recent 2023-25
+Raw extract of Call Report filings,8348,7922,5498
+Keep each bank's latest filing,8348,7922,4757
+"Drop banks with no loans, deposits or equity",8195,7789,4645
+Drop banks outside the four Census regions,8178,7772,4637
+Drop missing loan mix or controls,8178,7772,4637
+Drop banks with fewer than 10 of 12 valid quarters,7269,6894,4261
+Drop banks with Z ≤ 0 (losses larger than equity),7267,6821,4259
+Final sample (bank-periods),7267,6821,4259
