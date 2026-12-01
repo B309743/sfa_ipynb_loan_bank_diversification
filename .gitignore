@@ -3,3 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 
+
+# WRDS data: kept locally, not published
+data/
